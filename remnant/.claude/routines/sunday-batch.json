@@ -1,0 +1,70 @@
+{
+  "name": "REMNANT Sunday Batch",
+  "description": "Weekly automated content production pipeline. Generates 7 REMNANT videos every Sunday morning.",
+  "schedule": {
+    "cron": "0 6 * * 0",
+    "timezone": "America/Los_Angeles",
+    "description": "Every Sunday at 6:00am Pacific"
+  },
+  "skill": "weekly-batch",
+  "working_directory": "/remnant",
+  "environment": {
+    "required": [
+      "ELEVENLABS_API_KEY",
+      "HIGGSFIELD_API_KEY",
+      "GOOGLE_SHEETS_ID"
+    ],
+    "optional": [
+      "REMNANT_VOICE_ID"
+    ]
+  },
+  "steps": [
+    {
+      "id": "analytics",
+      "name": "Run analytics review",
+      "skill": "analytics-reviewer",
+      "args": {
+        "csv_path": "tracker/content-log.csv",
+        "lookback_weeks": 4
+      }
+    },
+    {
+      "id": "batch",
+      "name": "Generate weekly content batch",
+      "skill": "weekly-batch",
+      "depends_on": ["analytics"],
+      "args": {
+        "output_dir": "content/completed",
+        "require_approval": true
+      }
+    },
+    {
+      "id": "report",
+      "name": "Upload batch report to Google Sheets",
+      "action": "google_sheets_append",
+      "depends_on": ["batch"],
+      "args": {
+        "spreadsheet_id": "${GOOGLE_SHEETS_ID}",
+        "range": "Batch Log!A:J",
+        "source": "content/completed/batch-report-latest.md"
+      }
+    }
+  ],
+  "output": {
+    "directory": "content/completed",
+    "report_file": "batch-report-{date}.md",
+    "log_updates": "tracker/content-log.csv"
+  },
+  "approval": {
+    "required": true,
+    "description": "Human must change video status from 'generated' to 'approved' in content-log.csv before any video is marked ready to post.",
+    "approval_column": "status",
+    "approved_value": "approved",
+    "ready_value": "ready to post"
+  },
+  "notifications": {
+    "on_complete": "Batch report saved to content/completed/. Review and approve in tracker/content-log.csv.",
+    "on_error": "Weekly batch encountered errors. Check content/completed/batch-report-{date}.md for details."
+  },
+  "manual_trigger": "claude -p \"Run the REMNANT weekly batch now\" --skill weekly-batch --cwd /remnant"
+}

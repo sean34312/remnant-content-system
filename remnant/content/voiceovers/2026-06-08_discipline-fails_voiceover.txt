@@ -1,0 +1,45 @@
+# VOICEOVER SCRIPT — discipline-fails
+# Voice: REMNANT_V1
+# Estimated Duration: 60 seconds
+# ElevenLabs Model: eleven_turbo_v2_5
+# Pacing: measured, 85–90% normal speed, baritone, no upward inflection
+
+# PACING NOTES:
+# Hook: deliver at 90% pace — pause 1.2s before body begins
+# Data points: slow to 80% — numbers need to land
+# "The floor was the cortisol" — hold the pause before it. That's the kicker.
+
+---
+
+Discipline doesn't fail because you're weak.<break time="1.2s"/> It fails because of cortisol.<break time="1.5s"/>
+
+Every time you've told yourself you lacked willpower, you were diagnosing the wrong system.<break time="0.5s"/> Willpower is a function of the prefrontal cortex.<break time="0.5s"/> The part of the brain responsible for executive decision-making.<break time="0.8s"/> Cortisol doesn't just make you anxious.<break time="0.5s"/> It actively degrades prefrontal cortex function.<break time="1.0s"/>
+
+When cortisol is chronically elevated — from poor sleep, caloric restriction, high work pressure, or social conflict — the prefrontal cortex goes offline.<break time="0.5s"/> Not metaphorically.<break time="0.5s"/> Measurably.<break time="0.8s"/> Decision-making degrades.<break time="0.5s"/> Impulse control drops.<break time="0.5s"/> The behavior you call weakness is your neurochemistry responding to threat.<break time="1.0s"/>
+
+A study from Rockefeller University found that chronic stress caused <emphasis level="moderate">measurable atrophy</emphasis> in prefrontal dendrites over a twenty-one day period.<break time="0.5s"/> The subjects showed reduced decision-making capacity and increased habit-driven behavior.<break time="0.5s"/> The habits that win during high-cortisol periods are the ones requiring the least executive function.<break time="0.5s"/> Which means your worst habits.<break time="0.5s"/> Not your best ones.<break time="1.0s"/>
+
+This is why sleep quality — not motivation — is the first variable to fix.<break time="0.5s"/> Eight hours of sleep drops cortisol by thirty to forty percent from a sleep-deprived baseline.<break time="0.5s"/> You don't build discipline on a damaged prefrontal cortex.<break time="0.5s"/> You rebuild the cortex first.<break time="1.2s"/>
+
+The floor was the cortisol.<break time="0.8s"/> Not your character.<break time="1.2s"/>
+
+Save this.
+
+---
+
+# ElevenLabs API Call (execute when ELEVENLABS_API_KEY is set):
+#
+# curl -X POST https://api.elevenlabs.io/v1/text-to-speech/${REMNANT_VOICE_ID} \
+#   -H "xi-api-key: ${ELEVENLABS_API_KEY}" \
+#   -H "Content-Type: application/json" \
+#   -d '{
+#     "text": "[paste SSML text above]",
+#     "model_id": "eleven_turbo_v2_5",
+#     "voice_settings": {
+#       "stability": 0.75,
+#       "similarity_boost": 0.80,
+#       "style": 0.20,
+#       "use_speaker_boost": true
+#     }
+#   }' \
+#   --output content/voiceovers/2026-06-08_discipline-fails.mp3

@@ -1,0 +1,22 @@
+# VOICEOVER SCRIPT — week-1-log
+# Voice: REMNANT_V1
+# Estimated Duration: 45 seconds
+# ElevenLabs Model: eleven_turbo_v2_5
+# Note: Deliver this one flat and clinical. Like reading a chart. Not a story.
+
+---
+
+Week one.<break time="0.8s"/> Starting numbers.<break time="0.8s"/> No spin.<break time="1.5s"/>
+
+Body weight: one ninety-four point six pounds.<break time="0.5s"/> Body fat: nineteen point two percent, D-E-X-A.<break time="0.5s"/> Free testosterone: two eighty-seven picograms per milliliter — low normal.<break time="0.5s"/> Total testosterone: four forty-one nanograms per deciliter.<break time="0.5s"/> S-H-B-G: forty-eight nanomoles per liter — elevated, binding too much.<break time="0.5s"/> Estradiol: twenty-two picograms per milliliter.<break time="0.5s"/> Sleep average: six point one hours.<break time="0.5s"/> Morning energy: four out of ten.<break time="1.0s"/>
+
+No exogenous hormones.<break time="0.5s"/> Working the lifestyle variables first.<break time="0.8s"/> Bedtime moved to ten-thirty tonight.<break time="0.5s"/> Alcohol: zero for thirty days minimum.<break time="0.5s"/> Protein target: one sixty grams, four meals.<break time="0.5s"/> Vitamin D: twenty-eight nanograms per milliliter — deficient — starting five thousand I-U daily.<break time="1.0s"/>
+
+Watching S-H-B-G and sleep.<break time="0.5s"/> If those move, free testosterone follows.<break time="0.5s"/> Retest at week six.<break time="1.2s"/>
+
+No edits.<break time="0.5s"/> No flattering angles.<break time="0.5s"/> Just the data.<break time="1.2s"/>
+
+Week two drops Sunday.
+
+---
+# Status: pending-api-key

@@ -1,0 +1,24 @@
+# VOICEOVER SCRIPT — trt-at-25
+# Voice: REMNANT_V1
+# Estimated Duration: 58 seconds
+# ElevenLabs Model: eleven_turbo_v2_5
+
+---
+
+Most men get their T-R-T dosing wrong in the first month.<break time="1.2s"/>
+
+Not because the doctor gave them the wrong number.<break time="0.5s"/> Because they didn't understand the lag.<break time="1.0s"/>
+
+Testosterone cypionate has a half-life of roughly eight days.<break time="0.5s"/> That means when you inject on week one, your levels are still climbing through week three.<break time="0.5s"/> Most men feel nothing at week two and assume it's not working.<break time="1.0s"/>
+
+So they push for a higher dose before their system has equilibrated.<break time="0.5s"/> Then their estrogen follows the testosterone up.<break time="0.5s"/> Now they're dealing with water retention, mood instability, and a doctor who doesn't understand why.<break time="1.0s"/>
+
+The protocol: inject consistently for eight weeks before drawing labs.<break time="0.5s"/> Don't adjust dose before that.<break time="0.5s"/> Don't compare week two to week six.<break time="0.5s"/> Trough and peak levels mean nothing until you've run at least three full half-lives.<break time="1.0s"/>
+
+The men who get T-R-T right aren't the ones who got the best starting dose.<break time="0.5s"/> They're the ones who didn't move the target while the system was still loading.<break time="1.2s"/>
+
+Save this.
+
+---
+# Status: pending-api-key
+# Run ElevenLabs API call once ELEVENLABS_API_KEY and REMNANT_VOICE_ID are configured

@@ -1,0 +1,21 @@
+# HIGGSFIELD TEST OUTPUT
+# Status: pending-api-key
+#
+# To run the test, set your Higgsfield API key and execute:
+#
+# export HIGGSFIELD_API_KEY=your_key_here
+# npx higgsfield generate \
+#   --prompt "Cinematic dark gym interior, 4am, single overhead light source, close-up of hands wrapping wrists with athletic tape, desaturated, no faces visible, 9:16 aspect ratio, photorealistic, Soul model" \
+#   --model soul \
+#   --aspect-ratio 9:16 \
+#   --duration 5 \
+#   --output content/visuals/test-output/ \
+#   --save-job-id content/visuals/test-output.txt
+#
+# On success, this file will contain a job ID like:
+# JOB_ID: hf_job_xxxxxxxxxxxxxxxx
+#
+# Check status: npx higgsfield status --job-id hf_job_xxxxxxxxxxxxxxxx
+# Download: npx higgsfield download --job-id hf_job_xxxxxxxxxxxxxxxx --output content/visuals/test-output/
+
+JOB_ID: pending-api-key

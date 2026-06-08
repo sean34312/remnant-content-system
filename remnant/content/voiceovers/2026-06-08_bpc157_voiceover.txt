@@ -1,0 +1,21 @@
+# VOICEOVER SCRIPT — bpc157
+# Voice: REMNANT_V1
+# Estimated Duration: 60 seconds
+# ElevenLabs Model: eleven_turbo_v2_5
+
+---
+
+B-P-C one fifty-seven has forty-seven published studies.<break time="0.5s"/> TikTok is citing one of them.<break time="1.5s"/>
+
+Most of the research on B-P-C one fifty-seven is animal — rats and rodents.<break time="0.5s"/> Not humans.<break time="0.5s"/> That doesn't make it worthless.<break time="0.5s"/> It means the mechanism is established, the human dosing is extrapolated, and anyone telling you they know the exact protocol is guessing.<break time="1.0s"/>
+
+The animal data is consistent.<break time="0.5s"/> B-P-C one fifty-seven accelerates tendon-to-bone healing.<break time="0.5s"/> It upregulates growth hormone receptors in the gut.<break time="0.5s"/> It reduces inflammation via nitric oxide pathway modulation.<break time="0.5s"/> These mechanisms are real.<break time="0.5s"/> The question is whether the same effect translates to oral or injectable use in humans at the doses being used — and there's no human R-C-T to answer that.<break time="1.0s"/>
+
+TikTok says: I healed my knee in three weeks.<break time="0.5s"/> The study they're referencing: Achilles tendon repair in rats, at ten micrograms per kilogram, injected locally, not orally.<break time="0.5s"/> The bioavailability of oral B-P-C one fifty-seven in humans is unknown.<break time="0.5s"/> The half-life of injectable B-P-C in humans is unknown.<break time="0.5s"/> These are not reasons to dismiss it.<break time="0.5s"/> They are reasons to be precise about what you know versus what you're assuming.<break time="1.0s"/>
+
+Know which claims are from data.<break time="0.5s"/> Know which are from anecdote.<break time="0.5s"/> Run them differently.<break time="1.2s"/>
+
+Save this.
+
+---
+# Status: pending-api-key

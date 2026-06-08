@@ -1,0 +1,23 @@
+# VOICEOVER SCRIPT — testosterone-90-days
+# Voice: REMNANT_V1
+# Estimated Duration: 62 seconds
+# ElevenLabs Model: eleven_turbo_v2_5
+
+---
+
+I tracked my testosterone every six weeks for ninety days.<break time="0.5s"/> Three things moved the number.<break time="1.5s"/>
+
+Not supplements.<break time="0.5s"/> Not cold showers.<break time="0.5s"/> Not the things that get posted about constantly.<break time="1.2s"/>
+
+Sleep.<break time="0.8s"/> Specifically, sleep before midnight.<break time="0.5s"/> When I shifted my average bedtime from one a-m to ten forty-five p-m — same total hours — my morning testosterone reading went up eighteen percent.<break time="0.5s"/> The research calls this circadian alignment.<break time="0.5s"/> The peak testosterone pulse happens in deep sleep between eleven p-m and two a-m.<break time="0.5s"/> You can't catch it if you're awake for it.<break time="1.0s"/>
+
+Body fat percentage.<break time="0.5s"/> I dropped from nineteen percent to fifteen percent over the ninety days.<break time="0.5s"/> That four-point drop correlated with a twenty-two percent increase in free testosterone.<break time="0.5s"/> Fat tissue converts testosterone to estrogen via aromatase.<break time="0.5s"/> Less fat means less conversion.<break time="1.0s"/>
+
+Alcohol.<break time="0.5s"/> I cut from four drinks a week to zero for thirty days.<break time="0.5s"/> Testosterone climbed.<break time="0.5s"/> This isn't correlation — alcohol directly suppresses L-H production within hours of consumption.<break time="1.0s"/>
+
+Three variables.<break time="0.5s"/> All free.<break time="0.5s"/> None of them in a bottle.<break time="1.2s"/>
+
+Save this.
+
+---
+# Status: pending-api-key

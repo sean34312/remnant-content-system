@@ -1,0 +1,23 @@
+# VOICEOVER SCRIPT — stopped-supplement
+# Voice: REMNANT_V1
+# Estimated Duration: 55 seconds
+# ElevenLabs Model: eleven_turbo_v2_5
+
+---
+
+I stopped taking it after I actually read the study.<break time="1.5s"/>
+
+Zinc.<break time="0.8s"/> Specifically, zinc at thirty to fifty milligrams per day — which is what most testosterone-support formulas include.<break time="0.5s"/> The claim: zinc deficiency suppresses testosterone, so supplementing zinc raises testosterone.<break time="1.0s"/>
+
+The claim is half right.<break time="0.5s"/> Zinc deficiency does suppress testosterone.<break time="0.5s"/> The original study showing this used men who were clinically zinc deficient — below seventy micrograms per deciliter in serum.<break time="0.5s"/> Their testosterone normalized when they corrected the deficiency.<break time="0.5s"/> That's it.<break time="0.5s"/> That's the whole study.<break time="0.5s"/> It did not show that zinc raises testosterone above baseline in men who are already replete.<break time="1.0s"/>
+
+Most men eating any amount of animal protein are not zinc deficient.<break time="0.5s"/> A single serving of beef contains roughly seven milligrams of zinc.<break time="0.5s"/> Oysters run seventy-four milligrams per one hundred grams.<break time="0.5s"/> If you eat meat regularly, you are almost certainly not the population the study was conducted on.<break time="1.0s"/>
+
+I ran a serum zinc test.<break time="0.5s"/> Ninety-four micrograms per deciliter.<break time="0.5s"/> Mid-range adequate.<break time="0.5s"/> I stopped the supplement.<break time="0.5s"/> Nothing changed.<break time="0.5s"/> Which was the point.<break time="1.0s"/>
+
+Test first.<break time="0.5s"/> Supplement second.<break time="1.2s"/>
+
+Affiliate link in bio — I earn a commission if you buy.<break time="0.5s"/> Link in bio.
+
+---
+# Status: pending-api-key

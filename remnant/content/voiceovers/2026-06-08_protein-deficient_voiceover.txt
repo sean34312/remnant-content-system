@@ -1,0 +1,23 @@
+# VOICEOVER SCRIPT — protein-deficient
+# Voice: REMNANT_V1
+# Estimated Duration: 57 seconds
+# ElevenLabs Model: eleven_turbo_v2_5
+
+---
+
+Most men eating one hundred fifty grams of protein are still protein deficient.<break time="1.5s"/>
+
+Not in total intake.<break time="0.5s"/> In timing and distribution.<break time="0.8s"/> The research on muscle protein synthesis shows that the body can only process roughly thirty-five to forty grams of protein per meal toward muscle building.<break time="0.5s"/> Everything beyond that gets oxidized or stored.<break time="0.5s"/> One large meal can't fix a deficit built across the rest of the day.<break time="1.0s"/>
+
+A two thousand nine study in the Journal of Nutrition compared subjects eating the same daily protein — either in one large meal or spread across four.<break time="0.5s"/> The distributed group showed twenty-five percent greater muscle protein synthesis.<break time="0.5s"/> Same total intake.<break time="0.5s"/> Different outcome entirely.<break time="1.0s"/>
+
+If you're eating one or two meals per day and hitting one hundred fifty grams in those windows, you're likely maximizing two synthesis spikes and leaving the rest of the day catabolic.<break time="0.5s"/> The muscle isn't counting total grams.<break time="0.5s"/> It's counting availability windows.<break time="1.0s"/>
+
+Body weight in pounds, multiplied by point eighty-two, distributed across four meals.<break time="0.5s"/> That's your target.<break time="0.5s"/> Not the gram count on your tracker at eleven p-m.<break time="1.0s"/>
+
+The deficit isn't always in the number.<break time="0.5s"/> Sometimes it's in the timing.<break time="1.2s"/>
+
+Save this.
+
+---
+# Status: pending-api-key

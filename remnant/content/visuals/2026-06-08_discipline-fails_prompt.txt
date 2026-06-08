@@ -1,0 +1,30 @@
+# VISUAL PROMPT — discipline-fails
+# Pillar: mental-architecture
+# Model: soul (photorealistic)
+# Status: pending-api-key
+
+# HIGGSFIELD CLI COMMAND (run once HIGGSFIELD_API_KEY is set):
+# ============================================================
+
+npx higgsfield generate \
+  --prompt "Cinematic dark home office interior, 3am, single desk lamp casting warm cone of light on surface, close-up of hands resting on an open notebook with handwritten notes, pen between fingers, desaturated color palette, no faces visible, muted amber and shadow tones, slight paper texture visible, dust particles in lamp light, 9:16 vertical format, photorealistic, static frame with subtle depth of field" \
+  --model soul \
+  --aspect-ratio 9:16 \
+  --duration 10 \
+  --output content/visuals/2026-06-08_discipline-fails/ \
+  --save-job-id content/visuals/2026-06-08_discipline-fails_job-id.txt
+
+# ALTERNATE PROMPT (if first returns too bright):
+# "Cinematic dark bedroom, predawn, single bedside lamp, close-up of a phone alarm showing 3:07am, hands reaching to dismiss, desaturated blue-grey palette, no faces visible, underexposed background, 9:16 vertical format, photorealistic, static frame"
+
+# JOB ID (populated after successful API call):
+# JOB_ID: pending-api-key
+
+# TEST PROMPT (for initial Higgsfield verification):
+# npx higgsfield generate \
+#   --prompt "Cinematic dark gym interior, 4am, single overhead light source, close-up of hands wrapping wrists with athletic tape, desaturated, no faces visible, 9:16 aspect ratio, photorealistic, Soul model" \
+#   --model soul \
+#   --aspect-ratio 9:16 \
+#   --duration 5 \
+#   --output content/visuals/test-output/ \
+#   --save-job-id content/visuals/test-output.txt
