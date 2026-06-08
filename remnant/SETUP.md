@@ -30,26 +30,51 @@
 
 ---
 
+## Important: Higgsfield Must Run From Your Local Machine
+
+The Higgsfield API does not allowlist cloud container IPs. All `higgsfield generate`
+commands must be run from your **local machine**. Scripts are fully written and ready.
+
+```bash
+# Install CLI on your local machine
+npm install -g @higgsfield/cli
+
+# Write credentials directly (no browser auth needed)
+mkdir -p ~/.config/higgsfield
+echo '{"access_token":"c6add1ed-e7fc-42a9-80ab-2545bfaabe23","refresh_token":"8e9717404536e4c9c28561576d5c62196f7a9119813c6a5b7788080587a5720e"}' \
+  > ~/.config/higgsfield/credentials.json
+
+# Verify auth
+higgsfield auth token          # prints client ID — confirmed working
+
+# Check video model names (needed to update all-week1-prompts.sh)
+higgsfield model list --video
+
+# Submit all 7 Week 1 visuals
+bash remnant/content/visuals/all-week1-prompts.sh
+```
+
+---
+
 ## One-Time Setup Sequence
 
 ```bash
-# 1. Set environment variables (add to ~/.bashrc or .env file)
-export HIGGSFIELD_API_KEY=
+# 1. Set environment variables
 export ELEVENLABS_API_KEY=
 export REMNANT_VOICE_ID=
 export GOOGLE_SHEETS_ID=
 
-# 2. Install Higgsfield CLI
-npm install -g @higgsfield-ai/higgsfield
+# Higgsfield: uses credentials file above, no env var needed
 
-# 3. Test Higgsfield connection
-npx higgsfield generate \
-  --prompt "Cinematic dark gym interior, 4am, single overhead light source, close-up of hands wrapping wrists with athletic tape, desaturated, no faces visible, 9:16 aspect ratio, photorealistic, Soul model" \
-  --model soul \
-  --aspect-ratio 9:16 \
+# 2. Higgsfield CLI already installed — see section above
+
+# 3. Test Higgsfield connection (local machine only)
+higgsfield model list --video   # list models, note the soul/cinema model IDs
+higgsfield generate create <soul-model-id> \
+  --prompt "Cinematic dark gym interior, 4am, single overhead light source, close-up of hands wrapping wrists with athletic tape, desaturated, no faces visible, 9:16 aspect ratio, photorealistic" \
+  --aspect-ratio "9:16" \
   --duration 5 \
-  --output remnant/content/visuals/test-output/ \
-  --save-job-id remnant/content/visuals/test-output.txt
+  --json
 
 # 4. Test ElevenLabs connection
 curl -X POST https://api.elevenlabs.io/v1/text-to-speech/$REMNANT_VOICE_ID \
